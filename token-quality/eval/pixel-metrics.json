@@ -1,0 +1,231 @@
+{
+  "perApp": {
+    "vanilla": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0033,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 10.4857,
+        "colorfulness_std": 0.0398,
+        "rmsContrast_mean": 17.7173,
+        "rmsContrast_std": 0.0734,
+        "meanLum_mean": 10.0844,
+        "meanLum_std": 0.0682
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0037,
+        "edgeDensity_std": 0.0001,
+        "colorfulness_mean": 14.3783,
+        "colorfulness_std": 0.1672,
+        "rmsContrast_mean": 25.1488,
+        "rmsContrast_std": 0.4734,
+        "meanLum_mean": 12.3828,
+        "meanLum_std": 0.1779
+      }
+    },
+    "vanilla-2": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0046,
+        "edgeDensity_std": 0.0001,
+        "colorfulness_mean": 9.8071,
+        "colorfulness_std": 0.0425,
+        "rmsContrast_mean": 14.2827,
+        "rmsContrast_std": 0.4369,
+        "meanLum_mean": 2.3728,
+        "meanLum_std": 0.1031
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0067,
+        "edgeDensity_std": 0.0001,
+        "colorfulness_mean": 14.0787,
+        "colorfulness_std": 0.0876,
+        "rmsContrast_mean": 19.5618,
+        "rmsContrast_std": 0.8714,
+        "meanLum_mean": 3.9912,
+        "meanLum_std": 0.3108
+      }
+    },
+    "vanilla-3": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0026,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 14.5709,
+        "colorfulness_std": 0.2639,
+        "rmsContrast_mean": 18.674,
+        "rmsContrast_std": 0.3079,
+        "meanLum_mean": 10.0843,
+        "meanLum_std": 0.0375
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0034,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 21.4855,
+        "colorfulness_std": 0.4291,
+        "rmsContrast_mean": 28.813,
+        "rmsContrast_std": 0.4713,
+        "meanLum_mean": 13.0066,
+        "meanLum_std": 0.0743
+      }
+    },
+    "ponytail": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.003,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 7.9562,
+        "colorfulness_std": 0.0037,
+        "rmsContrast_mean": 11.8444,
+        "rmsContrast_std": 0.0134,
+        "meanLum_mean": 7.9682,
+        "meanLum_std": 0.001
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0033,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 9.7695,
+        "colorfulness_std": 0.0068,
+        "rmsContrast_mean": 13.7021,
+        "rmsContrast_std": 0.0402,
+        "meanLum_mean": 8.8097,
+        "meanLum_std": 0.0063
+      }
+    },
+    "ponytail-2": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0038,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 13.158,
+        "colorfulness_std": 0.0344,
+        "rmsContrast_mean": 15.0167,
+        "rmsContrast_std": 0.1014,
+        "meanLum_mean": 9.7431,
+        "meanLum_std": 0.0414
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0048,
+        "edgeDensity_std": 0.0001,
+        "colorfulness_mean": 18.7436,
+        "colorfulness_std": 0.051,
+        "rmsContrast_mean": 21.2284,
+        "rmsContrast_std": 0.1458,
+        "meanLum_mean": 11.4683,
+        "meanLum_std": 0.0822
+      }
+    },
+    "ponytail-3": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0026,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 10.4109,
+        "colorfulness_std": 0.057,
+        "rmsContrast_mean": 14.9627,
+        "rmsContrast_std": 0.0428,
+        "meanLum_mean": 8.9324,
+        "meanLum_std": 0.0016
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0032,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 14.9276,
+        "colorfulness_std": 0.1004,
+        "rmsContrast_mean": 22.5546,
+        "rmsContrast_std": 0.0806,
+        "meanLum_mean": 10.2754,
+        "meanLum_std": 0.004
+      }
+    },
+    "caveman": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0034,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 13.1297,
+        "colorfulness_std": 0.0124,
+        "rmsContrast_mean": 15.6943,
+        "rmsContrast_std": 0.0651,
+        "meanLum_mean": 9.6349,
+        "meanLum_std": 0.0197
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0042,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 18.9574,
+        "colorfulness_std": 0.0212,
+        "rmsContrast_mean": 22.4083,
+        "rmsContrast_std": 0.128,
+        "meanLum_mean": 11.4177,
+        "meanLum_std": 0.0565
+      }
+    },
+    "caveman-2": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0027,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 9.6836,
+        "colorfulness_std": 0.0155,
+        "rmsContrast_mean": 15.7364,
+        "rmsContrast_std": 0.1165,
+        "meanLum_mean": 17.7033,
+        "meanLum_std": 0.1461
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0024,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 13.1847,
+        "colorfulness_std": 0.0357,
+        "rmsContrast_mean": 20.2481,
+        "rmsContrast_std": 0.1271,
+        "meanLum_mean": 27.5456,
+        "meanLum_std": 0.3027
+      }
+    },
+    "caveman-3": {
+      "shots": 4,
+      "full": {
+        "edgeDensity_mean": 0.0031,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 8.0276,
+        "colorfulness_std": 0.0073,
+        "rmsContrast_mean": 13.6253,
+        "rmsContrast_std": 0.1016,
+        "meanLum_mean": 8.9966,
+        "meanLum_std": 0.0205
+      },
+      "scene": {
+        "edgeDensity_mean": 0.0036,
+        "edgeDensity_std": 0.0,
+        "colorfulness_mean": 10.3794,
+        "colorfulness_std": 0.0196,
+        "rmsContrast_mean": 18.4867,
+        "rmsContrast_std": 0.1362,
+        "meanLum_mean": 10.0972,
+        "meanLum_std": 0.0412
+      }
+    }
+  },
+  "perVariantMean": {
+    "vanilla": {
+      "edgeDensity_mean": 0.0046,
+      "colorfulness_mean": 16.6475,
+      "rmsContrast_mean": 24.5079,
+      "edgeDensity_within_app_std": 0.0001
+    },
+    "ponytail": {
+      "edgeDensity_mean": 0.0038,
+      "colorfulness_mean": 14.4802,
+      "rmsContrast_mean": 19.1617,
+      "edgeDensity_within_app_std": 0.0
+    },
+    "caveman": {
+      "edgeDensity_mean": 0.0034,
+      "colorfulness_mean": 14.1738,
+      "rmsContrast_mean": 20.381,
+      "edgeDensity_within_app_std": 0.0
+    }
+  }
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ORBITAL — Interactive Solar System</title>
+  <meta name="description" content="ORBITAL — an interactive 3D map of the solar system. Drag to orbit, scroll to zoom, click a body to follow it." />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#05070d" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle%20cx='16'%20cy='16'%20r='5'%20fill='%2367e8f9'/%3E%3Ccircle%20cx='16'%20cy='16'%20r='12'%20fill='none'%20stroke='%2367e8f9'%20stroke-opacity='0.5'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <div class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+  </div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <h1 class="sr-only">ORBITAL — interactive 3D solar system</h1>
+
+  <header class="block title-block">
+    <p class="app-name">ORBITAL</p>
+    <p class="tagline">An interactive map of the solar system</p>
+  </header>
+
+  <nav class="block nav-block" aria-label="Quick navigation">
+    <div id="quick-nav" class="quick-nav"></div>
+  </nav>
+
+  <section class="block time-block" aria-label="Time controls">
+    <button id="play-toggle" class="icon-btn" type="button" aria-label="Pause" aria-pressed="true">
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+        <g class="icon-pause"><rect x="4" y="3" width="3" height="10" rx="1"></rect><rect x="9" y="3" width="3" height="10" rx="1"></rect></g>
+        <path class="icon-play" d="M5 3.4v9.2L13 8z"></path>
+      </svg>
+    </button>
+    <label class="sr-only" for="speed">Time speed</label>
+    <input id="speed" class="range" type="range" min="0" max="5" step="0.1" value="1" aria-label="Time speed" />
+    <output id="speed-value" class="speed-value" for="speed">1.0×</output>
+  </section>
+
+  <div class="block toggles-block">
+    <p id="hint" class="hint">Drag to orbit · Scroll to zoom · Click a planet</p>
+    <button id="toggle-orbits" class="toggle" type="button" aria-pressed="true">Orbit lines</button>
+  </div>
+
+  <div id="hover-label" class="hover-label" aria-hidden="true"></div>
+
+  <aside id="info-panel" class="info-panel" aria-label="Body information" aria-live="polite" aria-hidden="true" hidden>
+    <button id="panel-close" class="icon-btn panel-close" type="button" aria-label="Close info panel">
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+        <path d="M4 4l8 8M12 4l-8 8"></path>
+      </svg>
+    </button>
+    <p id="ip-type" class="ip-type"></p>
+    <h2 id="ip-name" class="ip-name"></h2>
+    <dl class="ip-rows">
+      <div class="ip-row"><dt>Diameter</dt><dd id="ip-diameter"></dd></div>
+      <div class="ip-row"><dt>Distance from Sun</dt><dd id="ip-distance"></dd></div>
+      <div class="ip-row"><dt>Orbital period</dt><dd id="ip-period"></dd></div>
+      <div class="ip-row"><dt>Day length</dt><dd id="ip-day"></dd></div>
+      <div class="ip-row"><dt>Moons</dt><dd id="ip-moons"></dd></div>
+    </dl>
+    <p id="ip-fact" class="ip-fact"></p>
+    <button id="panel-overview" class="overview-btn" type="button">Back to overview</button>
+    <p class="ip-hint">Esc returns to the overview</p>
+  </aside>
+  <p id="live-region" class="sr-only" aria-live="polite"></p>
+
+  <div id="help-overlay" class="help-backdrop" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+    <div class="help-card">
+      <h2 id="help-title">Keyboard shortcuts</h2>
+      <dl class="help-keys">
+        <div><dt><kbd>1</kbd>–<kbd>9</kbd></dt><dd>Focus Sun, then Mercury through Neptune</dd></div>
+        <div><dt><kbd>R</kbd></dt><dd>Reset to the overview</dd></div>
+        <div><dt><kbd>Space</kbd></dt><dd>Play or pause time</dd></div>
+        <div><dt><kbd>H</kbd></dt><dd>Show or hide this help</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Close the help overlay, panel, or focus</dd></div>
+        <div><dt>Drag</dt><dd>Orbit the camera</dd></div>
+        <div><dt>Scroll</dt><dd>Zoom in and out</dd></div>
+        <div><dt>Click</dt><dd>Fly to a body and open its panel</dd></div>
+      </dl>
+      <button id="help-close" class="overview-btn help-close" type="button">Got it</button>
+    </div>
+  </div>
+
+  <div id="loading" class="loading" aria-hidden="true">
+    <p class="loading-name">ORBITAL</p>
+    <p class="loading-status">loading…</p>
+  </div>
+
+  <noscript>
+    <p class="loading-status">ORBITAL needs JavaScript and WebGL to render the solar system.</p>
+  </noscript>
+</body>
+</html>

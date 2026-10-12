@@ -1,0 +1,9 @@
+[{"title":"Ponytail build (ponytail skill)","tokens_input":139773,"tokens_output":26245,"tokens_reasoning":96053,"tokens_cache_read":3388416,"cost":0.10450999800000003},
+{"title":"Vanilla build (no skill)","tokens_input":1694277,"tokens_output":80560,"tokens_reasoning":155692,"tokens_cache_read":29463808,"cost":0.48428417400000007},
+{"title":"Caveman build (caveman skill)","tokens_input":616764,"tokens_output":48313,"tokens_reasoning":110527,"tokens_cache_read":13538944,"cost":0.228435432},
+{"title":"Vanilla build 2 (no skill)","tokens_input":1909916,"tokens_output":108971,"tokens_reasoning":168389,"tokens_cache_read":44397440,"cost":0.58609571999999988},
+{"title":"Ponytail build 3 (ponytail skill)","tokens_input":1099697,"tokens_output":43885,"tokens_reasoning":130884,"tokens_cache_read":9722496,"cost":0.29898343799999988},
+{"title":"Caveman build 2 (caveman skill)","tokens_input":3868608,"tokens_output":164849,"tokens_reasoning":75514,"tokens_cache_read":59357568,"cost":0.902581704},
+{"title":"Ponytail build 2 (ponytail skill)","tokens_input":462296,"tokens_output":43377,"tokens_reasoning":91607,"tokens_cache_read":6740608,"cost":0.17055662400000002},
+{"title":"Vanilla build 3 (no skill)","tokens_input":2466956,"tokens_output":86799,"tokens_reasoning":186266,"tokens_cache_read":30299776,"cost":0.624781728},
+{"title":"Caveman build 3 (caveman skill)","tokens_input":1218213,"tokens_output":46760,"tokens_reasoning":112494,"tokens_cache_read":10754560,"cost":0.31054803}]

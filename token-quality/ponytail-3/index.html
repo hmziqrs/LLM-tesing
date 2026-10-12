@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBITAL — Interactive Solar System</title>
+<meta name="description" content="Interactive 3D solar system explorer. Drag to orbit, scroll to zoom, click a body for its details.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle%20cx='16'%20cy='16'%20r='6.5'%20fill='%235ad7f0'/%3E%3Cellipse%20cx='16'%20cy='16'%20rx='14'%20ry='5.5'%20fill='none'%20stroke='%235ad7f0'%20stroke-width='1.5'%20stroke-opacity='0.45'%20transform='rotate(-20%2016%2016)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<canvas id="scene" aria-label="Interactive 3D view of the solar system"></canvas>
+
+<div class="hud">
+  <header class="panel brand">
+    <h1>ORBITAL</h1>
+    <p>Solar system explorer</p>
+  </header>
+
+  <nav class="panel quicknav" id="quicknav" aria-label="Focus a body"></nav>
+
+  <div class="panel time" role="group" aria-label="Time controls">
+    <button id="play" class="btn" type="button" aria-label="Pause simulation">Pause</button>
+    <input id="speed" type="range" min="0" max="5" step="0.1" value="1" aria-label="Simulation speed, 0 to 5 times">
+    <output id="speed-out" for="speed">1.0×</output>
+  </div>
+
+  <div class="panel toggles">
+    <label class="check"><input id="orbits" type="checkbox" checked> Orbit lines</label>
+    <p class="hint">Drag to orbit • Scroll to zoom • Click a planet</p>
+  </div>
+</div>
+
+<div id="body-label" class="body-label" hidden></div>
+
+<aside id="info" class="info" aria-live="polite" aria-label="Body details" inert>
+  <h2 id="info-name"></h2>
+  <p id="info-type" class="type"></p>
+  <dl class="facts">
+    <div><dt>Diameter</dt><dd id="info-diameter"></dd></div>
+    <div><dt>Distance from Sun</dt><dd id="info-distance"></dd></div>
+    <div><dt>Orbital period</dt><dd id="info-period"></dd></div>
+    <div><dt>Day length</dt><dd id="info-day"></dd></div>
+    <div><dt>Moons</dt><dd id="info-moons"></dd></div>
+  </dl>
+  <p id="info-fact" class="fact"></p>
+  <button id="overview" class="btn wide" type="button">Back to overview</button>
+</aside>
+
+<div id="help" class="help" role="dialog" aria-label="Keyboard shortcuts" hidden>
+  <div class="help-card">
+    <h2>Keyboard</h2>
+    <dl>
+      <dt>1 – 9</dt><dd>Focus Sun through Neptune</dd>
+      <dt>R</dt><dd>Back to overview</dd>
+      <dt>Space</dt><dd>Pause / resume</dd>
+      <dt>H</dt><dd>Toggle this panel</dd>
+      <dt>Esc</dt><dd>Back to overview</dd>
+    </dl>
+    <button id="help-close" class="btn wide" type="button">Close</button>
+  </div>
+</div>
+
+<div id="loading" class="loading"><p>ORBITAL — loading…</p></div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
