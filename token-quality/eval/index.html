@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>token-quality — visual audit</title>
+<style>
+  body { margin:0; background:#0b0e13; color:#e6edf3; font:14px/-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:28px; }
+  h1 { font-size:18px; font-weight:600; margin:0 0 4px; }
+  p.sub { color:#8b949e; margin:0 0 24px; }
+  h2 { font-size:15px; margin:28px 0 10px; border-left:3px solid #22d3ee; padding-left:10px; }
+  .row { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  figure { margin:0; }
+  img { width:100%; border:1px solid #21262d; border-radius:8px; display:block; }
+  figcaption { color:#8b949e; font-size:12px; margin-top:6px; }
+  .meta { color:#8b949e; font-size:12px; }
+  .meta b { color:#e6edf3; font-weight:600; }
+</style>
+</head>
+<body>
+<h1>token-quality — visual audit</h1>
+<p class="sub">Same spec, three skills. Desktop 1600×900, mobile 375×700, headless Chrome.</p>
+
+<div class="meta">
+<p><b>vanilla</b> — no skill · 2691 lines · 11 files · $0.4843 · 0 console msgs</p>
+<p><b>ponytail</b> — ponytail skill · 1042 lines · 4 files · $0.1045 · 0 console msgs</p>
+<p><b>caveman</b> — caveman skill · 1938 lines · 9 files · $0.2284 · 0 console msgs</p>
+</div>
+
+<h2>Overview (desktop)</h2>
+<div class="row">
+  <figure><img src="vanilla-overview.png" alt="vanilla overview"><figcaption>vanilla</figcaption></figure>
+  <figure><img src="ponytail-overview.png" alt="ponytail overview"><figcaption>ponytail</figcaption></figure>
+  <figure><img src="caveman-overview.png" alt="caveman overview"><figcaption>caveman</figcaption></figure>
+</div>
+
+<h2>Saturn focus + info panel (desktop)</h2>
+<div class="row">
+  <figure><img src="vanilla-saturn.png" alt="vanilla saturn"><figcaption>vanilla</figcaption></figure>
+  <figure><img src="ponytail-saturn.png" alt="ponytail saturn"><figcaption>ponytail</figcaption></figure>
+  <figure><img src="caveman-saturn.png" alt="caveman saturn"><figcaption>caveman</figcaption></figure>
+</div>
+
+<h2>Mobile 375px (bottom-sheet layout)</h2>
+<div class="row">
+  <figure><img src="vanilla-mobile.png" alt="vanilla mobile"><figcaption>vanilla — 3×3 grid nav</figcaption></figure>
+  <figure><img src="ponytail-mobile.png" alt="ponytail mobile"><figcaption>ponytail — tall nav, two full-width bars</figcaption></figure>
+  <figure><img src="caveman-mobile.png" alt="caveman mobile"><figcaption>caveman — scrollable nav row</figcaption></figure>
+</div>
+</body>
+</html>

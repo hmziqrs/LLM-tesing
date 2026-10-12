@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>token-quality — experiment hub</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%2322d3ee'/%3E%3C/svg%3E">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: radial-gradient(1200px 700px at 70% -10%, #0b1626 0%, #05070d 55%) #05070d;
+    color: #e6edf3;
+    font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 48px 32px 64px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  h1 { font-size: 22px; letter-spacing: .18em; font-weight: 600; margin: 0 0 6px; }
+  h1 .dot { color: #22d3ee; }
+  .sub { color: #8b949e; margin: 0 0 34px; max-width: 760px; }
+  .sub code { color: #a5f3fc; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .card {
+    background: rgba(13,18,27,.85);
+    border: 1px solid rgba(148,163,184,.14);
+    border-radius: 14px; overflow: hidden;
+    display: flex; flex-direction: column;
+    transition: transform .18s ease, border-color .18s ease;
+  }
+  .card:hover { transform: translateY(-3px); border-color: rgba(34,211,238,.45); }
+  .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; border-bottom: 1px solid rgba(148,163,184,.12); }
+  .card .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .name { font-size: 17px; font-weight: 650; display: flex; align-items: center; gap: 8px; }
+  .tag { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 99px; border: 1px solid; }
+  .tag.none { color: #94a3b8; border-color: rgba(148,163,184,.35); }
+  .tag.pony { color: #fbbf24; border-color: rgba(251,191,36,.4); }
+  .tag.cave { color: #22d3ee; border-color: rgba(34,211,238,.4); }
+  .verdict { color: #9fb0c3; font-size: 13.5px; flex: 1; }
+  .stats { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: #8b949e; }
+  .stats b { color: #e6edf3; font-weight: 600; }
+  .open {
+    display: inline-block; text-align: center; text-decoration: none;
+    background: #22d3ee; color: #04141a; font-weight: 650;
+    padding: 9px 14px; border-radius: 9px; font-size: 13.5px;
+  }
+  .open:hover { background: #67e8f9; }
+  .open.ghost { background: transparent; color: #67e8f9; border: 1px solid rgba(34,211,238,.45); }
+  .open.ghost:hover { background: rgba(34,211,238,.08); }
+  .row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 26px; }
+  .foot { margin-top: 40px; color: #6b7a8d; font-size: 12.5px; border-top: 1px solid rgba(148,163,184,.12); padding-top: 18px; }
+  .foot code { color: #94a3b8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>TOKEN<span class="dot">·</span>QUALITY</h1>
+  <p class="sub">
+    One detailed spec (<code>prompt.md</code> — an interactive 3D solar system), three subagents, three policies:
+    no skill / <code>ponytail</code> / <code>caveman</code>. Skills installed locally under <code>.agents/skills/</code>.
+    Costs measured from the session store; quality from an identical headless-Chrome audit.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <img src="eval/vanilla-overview.png" alt="vanilla overview">
+      <div class="body">
+        <div class="name">vanilla <span class="tag none">no skill</span></div>
+        <div class="verdict">Richest result: granulated sun, strongest textures, best HUD, current data. Also the most expensive — and the most verification-hungry.</div>
+        <div class="stats"><span><b>$0.4843</b></span><span><b>2,691</b> lines</span><span><b>11</b> files</span><span>0 console msgs</span></div>
+        <a class="open" href="vanilla/">Open app →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="eval/ponytail-overview.png" alt="ponytail overview">
+      <div class="body">
+        <div class="name">ponytail <span class="tag pony">ponytail</span></div>
+        <div class="verdict">Smallest complete solution — −78% cost, −61% code. Fully functional, visibly the least polished (Saturn exposure, nav wraps).</div>
+        <div class="stats"><span><b>$0.1045</b></span><span><b>1,042</b> lines</span><span><b>4</b> files</span><span>0 console msgs</span></div>
+        <a class="open" href="ponytail/">Open app →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="eval/caveman-overview.png" alt="caveman overview">
+      <div class="body">
+        <div class="name">caveman <span class="tag cave">caveman</span></div>
+        <div class="verdict">Compresses talk, not payload — −53% cost with top-tier visuals and modular code. Docs stayed plain prose, as the skill requires.</div>
+        <div class="stats"><span><b>$0.2284</b></span><span><b>1,938</b> lines</span><span><b>9</b> files</span><span>0 console msgs</span></div>
+        <a class="open" href="caveman/">Open app →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <a class="open ghost" href="eval/index.html">Visual audit (9 screenshots)</a>
+    <a class="open ghost" href="eval/REPORT.md">Full report (REPORT.md)</a>
+    <a class="open ghost" href="eval/audit-results.json">Raw audit JSON</a>
+    <a class="open ghost" href="prompt.md">The spec (prompt.md)</a>
+  </div>
+
+  <div class="foot">
+    Served by <code>python3 -m http.server 4173</code> from <code>token-quality/</code>.
+    Controls inside each app: drag to orbit · scroll to zoom · click a planet · keys 1–9 / R / Space / H.
+  </div>
+</div>
+</body>
+</html>
