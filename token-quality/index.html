@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>token-quality — experiment hub</title>
+<title>token-quality — v1 archive · v2 live</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%2322d3ee'/%3E%3C/svg%3E">
 <style>
   * { box-sizing: border-box; }
@@ -19,6 +19,7 @@
   h1 .dot { color: #22d3ee; }
   .sub { color: #8b949e; margin: 0 0 30px; max-width: 820px; }
   .sub code { color: #a5f3fc; }
+  h2 { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: #8b949e; margin: 40px 0 14px; }
   table.sum { border-collapse: collapse; width: 100%; margin: 0 0 34px; font-size: 13.5px; }
   table.sum th, table.sum td { text-align: left; padding: 9px 12px; border-bottom: 1px solid rgba(148,163,184,.14); }
   table.sum th { color: #8b949e; font-weight: 600; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
@@ -62,11 +63,27 @@
 <body>
 <div class="wrap">
   <h1>TOKEN<span class="dot">·</span>QUALITY</h1>
-  <p class="sub">
-    9 apps, 3 rounds per variant. One detailed spec (<code>prompt.md</code>, an interactive 3D solar system), fresh subagent each run,
-    same model, only the policy differs: no skill / <code>ponytail</code> / <code>caveman</code> (installed locally in <code>.agents/skills/</code>).
-    Costs are measured from the session store; quality from a uniform headless-Chrome audit + image metrics.
-  </p>
+<p class="sub">
+  9 builds (3 variants × 3 rounds) on the v1 spec — complete and archived below. The v2 spec is the live reproducibility contract;
+  9 v2 builds + evaluation pending approval. Same model, same agent type, fresh subagent each run; costs from the session store,
+  quality from a uniform headless-Chrome audit + image metrics. Skills installed locally in <code>.agents/skills/</code>.
+</p>
+
+<h2>What changed v1 → v2</h2>
+<p class="sub">v1 left geometry, textures, motion, camera and HUD copy to each run, so builds of the same variant looked like different products. v2 pins them, leaving only build quality free to vary. Full rationale: <a href="v1/eval/SPEC-NOTES.md">SPEC-NOTES.md</a>.</p>
+<table class="sum">
+<tr><th>area</th><th>v1 — unpinned choices</th><th>v2 — pinned values</th></tr>
+<tr><td>scale &amp; positions</td><td>radii, orbits, inclinations, initial angles chosen per run</td><td>seed table; Moon 0.28× Earth at 2.0× orbit; rings span 1.35–2.30×</td></tr>
+<tr><td>motion</td><td>periods and spins varied per build</td><td>exact periods 9–105 s, simTime contract, star drift 0.002 rad/s, slider 0–5 step 0.1</td></tr>
+<tr><td>textures</td><td>resolution, palettes, noise differed run to run</td><td>xorshift value noise, 4 octaves; 512×256 canvases; per-body palettes; fixed features</td></tr>
+<tr><td>space look</td><td>star count, colors, sizes differed</td><td>5,000 stars, 70/20/10 color mix, shell 300–900; bg #05070d; no nebula/twinkle</td></tr>
+<tr><td>light &amp; render</td><td>lighting and tone mapping varied</td><td>point light (2.0, decay 0) + ambient; ACESFilmic 1.15; two fixed glow sprites; no post-processing</td></tr>
+<tr><td>camera</td><td>pose, FOV, damping differed</td><td>(0, 75, 280), fov 45; panning off; 1.0 s cubic flights; &lt;5 px click rule</td></tr>
+<tr><td>text &amp; data</td><td>HUD copy and panel data varied</td><td>exact HUD copy strings; frozen info-panel data (Oct 2025)</td></tr>
+<tr><td>verification</td><td>no determinism requirements</td><td>determinism checklist: angle formula at t=60 s, byte-identical pause frames, scale spot-checks</td></tr>
+</table>
+
+<h2>v1 — archive (complete)</h2>
 
   <table class="sum">
     <tr>
@@ -91,59 +108,68 @@
 
   <div class="grid">
     <div class="card">
-      <img src="eval/vanilla-overview.png" alt="vanilla overview">
+      <img src="v1/eval/vanilla-overview.png" alt="vanilla overview">
       <div class="body">
         <div class="name">vanilla <span class="tag none">no skill</span></div>
         <div class="verdict">Consistent and richest: same scale every run (CV 5%), top scores on all three image proxies, most thorough self-verification. The benchmark to beat — and the priciest.</div>
         <div class="runs">
-          <a class="run" href="vanilla/"><b>R1</b> $0.48 · 2691L</a>
-          <a class="run" href="vanilla-2/"><b>R2</b> $0.59 · 2390L</a>
-          <a class="run" href="vanilla-3/"><b>R3</b> $0.62 · 2690L</a>
+          <a class="run" href="v1/vanilla/"><b>R1</b> $0.48 · 2691L</a>
+          <a class="run" href="v1/vanilla-2/"><b>R2</b> $0.59 · 2390L</a>
+          <a class="run" href="v1/vanilla-3/"><b>R3</b> $0.62 · 2690L</a>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <img src="eval/ponytail-overview.png" alt="ponytail overview">
+      <img src="v1/eval/ponytail-overview.png" alt="ponytail overview">
       <div class="body">
         <div class="name">ponytail <span class="tag pony">ponytail</span></div>
         <div class="verdict">Always the smallest build (1.0–1.8k lines) at −66% cost on average (median −71%). Fully functional every round; visual polish wandered the most run to run.</div>
         <div class="runs">
-          <a class="run" href="ponytail/"><b>R1</b> $0.10 · 1042L</a>
-          <a class="run" href="ponytail-2/"><b>R2</b> $0.17 · 1344L</a>
-          <a class="run" href="ponytail-3/"><b>R3</b> $0.30 · 1829L</a>
+          <a class="run" href="v1/ponytail/"><b>R1</b> $0.10 · 1042L</a>
+          <a class="run" href="v1/ponytail-2/"><b>R2</b> $0.17 · 1344L</a>
+          <a class="run" href="v1/ponytail-3/"><b>R3</b> $0.30 · 1829L</a>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <img src="eval/caveman-overview.png" alt="caveman overview">
+      <img src="v1/eval/caveman-overview.png" alt="caveman overview">
       <div class="body">
         <div class="name">caveman <span class="tag cave">caveman</span></div>
         <div class="verdict">Ties for best quality in its good runs, but its cost is volatile (CV 62%): one four-bug-hunt run cost more than any vanilla run and produced 165k output tokens. Chat-only savings cap nothing.</div>
         <div class="runs">
-          <a class="run" href="caveman/"><b>R1</b> $0.23 · 1938L</a>
-          <a class="run" href="caveman-2/"><b>R2</b> $0.90 · 2381L</a>
-          <a class="run" href="caveman-3/"><b>R3</b> $0.31 · 2045L</a>
+          <a class="run" href="v1/caveman/"><b>R1</b> $0.23 · 1938L</a>
+          <a class="run" href="v1/caveman-2/"><b>R2</b> $0.90 · 2381L</a>
+          <a class="run" href="v1/caveman-3/"><b>R3</b> $0.31 · 2045L</a>
         </div>
       </div>
     </div>
   </div>
 
   <div class="row">
-    <a class="open" href="eval/blind/">Blind ranking pack (9 anonymized)</a>
-    <a class="open ghost" href="eval/AGGREGATE.md">Aggregate report</a>
-    <a class="open ghost" href="eval/REPORT.md">Round-1 report</a>
-    <a class="open ghost" href="eval/index.html">Visual audit contact sheet</a>
-    <a class="open ghost" href="eval/audit-results-all.json">Raw audit JSON</a>
-    <a class="open ghost" href="prompt.md">The spec (prompt.md)</a>
-    <a class="open ghost" href="prompt-v1.md">v1 baseline spec</a>
+    <a class="open" href="v1/eval/blind/">Blind ranking pack (9 anonymized)</a>
+    <a class="open ghost" href="v1/eval/AGGREGATE.md">Aggregate report</a>
+    <a class="open ghost" href="v1/eval/REPORT.md">Round-1 report</a>
+    <a class="open ghost" href="v1/eval/index.html">Visual audit contact sheet</a>
+    <a class="open ghost" href="v1/eval/audit-results-all.json">Raw audit JSON</a>
+    <a class="open ghost" href="v1/eval/SPEC-NOTES.md">v1→v2 spec rationale</a>
+    <a class="open ghost" href="v1/prompt.md">v1 spec (archived)</a>
   </div>
+
+<h2>v2 — live</h2>
+<p class="sub">The reproducibility contract — diff table above. 9 builds (3 variants × 3 rounds) + evaluation are pending separate approval; results will land in <a href="v2/eval/">v2/eval/</a> and appear here.</p>
+<div class="row">
+  <a class="open" href="v2/prompt.md">v2 spec (prompt.md — live)</a>
+</div>
 
   <div class="foot">
     Served by <code>python3 -m http.server 4173</code> from <code>token-quality/</code>.
     Controls inside each app: drag to orbit · scroll to zoom · click a planet · keys 1–9 / R / Space / H.
-    Image metrics are descriptive proxies computed from 4 timed screenshots per app (scene-center crop); see <code>eval/AGGREGATE.md</code> for method, variance and caveats.
+    Image metrics are descriptive proxies computed from 4 timed screenshots per app (scene-center crop); see <code>v1/eval/AGGREGATE.md</code> for method, variance and caveats.<br>
+    URLs are versioned. Moved: <code>/vanilla/ … /caveman-3/</code> → <code>/v1/&lt;app&gt;/</code>, <code>/eval/</code> → <code>/v1/eval/</code>,
+    <code>/prompt-v1.md</code> → <code>/v1/prompt.md</code>, <code>/prompt.md</code> → <code>/v2/prompt.md</code>.
+    Old unversioned paths now 404; raw audit JSON keeps pre-move URLs as historical records.
   </div>
 </div>
 </body>
