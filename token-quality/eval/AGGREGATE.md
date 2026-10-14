@@ -1,6 +1,6 @@
 # token-quality — 3-round aggregate report
 
-9 apps total: every variant built 3 times from the same spec with fresh subagents (same model, same agent type),
+9 apps total: every variant built 3 times from the same spec (v1, archived as `prompt-v1.md`; the live spec is `prompt.md`) with fresh subagents (same model, same agent type),
 skills loaded locally. Costs from the session store; quality from a single uniform headless-Chrome audit of all 9 apps;
 objective image metrics from the same screenshots. Round-1 files: `REPORT.md`. Raw data: `sessions.json`, `audit-results-all.json`, `pixel-metrics.json`.
 
