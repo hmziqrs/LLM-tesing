@@ -2,11 +2,11 @@
 
 **Question:** how much do the `ponytail` and `caveman` tokens skills save, and what do they cost in output quality?
 
-**Method:** one identical, detailed spec (`../prompt-v1.md`, archived as the v1 baseline; the live spec is now
-`../prompt.md` — "ORBITAL", an interactive 3D solar system).
+**Method:** one identical, detailed spec (`../prompt.md`, archived as the v1 baseline; the live spec is now
+`../../v2/prompt.md` — "ORBITAL", an interactive 3D solar system).
 Three subagents, same agent type, same model (`deepseek-v4.1-flash`), launched in parallel, one per folder:
 
-| Variant | Skill loaded locally from `../.agents/skills/` |
+| Variant | Skill loaded locally from `../../.agents/skills/` |
 |---|---|
 | `vanilla/` | none (explicitly forbidden) |
 | `ponytail/` | `ponytail` (dietrichgebert/ponytail) |

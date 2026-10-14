@@ -1,7 +1,7 @@
 # Spec design notes (experiment log — not agent-facing)
 
-The current spec is `prompt.md`. The baseline spec used for the first 9 runs (3 variants × 3 rounds) is
-archived as `prompt-v1.md`. This note records why the spec was tightened and what to measure next.
+The current spec is `../../v2/prompt.md`. The baseline spec used for the first 9 runs (3 variants × 3 rounds) is
+archived as `../prompt.md`. This note records why the spec was tightened and what to measure next.
 
 ## What v1 left unpinned (observed variance across the 9 runs)
 
@@ -10,7 +10,7 @@ lighting and tone mapping, texture resolution/palette/noise, star count/colors/s
 strings, info-panel values and labels. Result: even within one variant, the three builds looked like three
 different products (different Saturn renderings in all three ponytail rounds; different layouts across vanilla).
 
-## What v2 pins (all now hard requirements in `prompt.md`)
+## What v2 pins (all now hard requirements in `../../v2/prompt.md`)
 
 | Area | Pinned to |
 |---|---|
@@ -31,6 +31,6 @@ different products (different Saturn renderings in all three ponytail rounds; di
 
 ## Reproducibility test for the next round
 
-Build the same variant twice from `prompt.md` and compare screenshots at fixed simulation times (t ≈ 2 s and
+Build the same variant twice from `../../v2/prompt.md` and compare screenshots at fixed simulation times (t ≈ 2 s and
 t ≈ 60 s at 1×, same viewport, no interaction): the mean absolute pixel difference should collapse relative to
 v1's cross-run variance. If some observable still drifts, name it and tighten that line only.

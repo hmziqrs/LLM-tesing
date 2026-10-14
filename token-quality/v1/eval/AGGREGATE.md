@@ -1,6 +1,6 @@
 # token-quality — 3-round aggregate report
 
-9 apps total: every variant built 3 times from the same spec (v1, archived as `prompt-v1.md`; the live spec is `prompt.md`) with fresh subagents (same model, same agent type),
+9 apps total: every variant built 3 times from the same spec (v1, archived as `../prompt.md`; the live spec is `../../v2/prompt.md`) with fresh subagents (same model, same agent type),
 skills loaded locally. Costs from the session store; quality from a single uniform headless-Chrome audit of all 9 apps;
 objective image metrics from the same screenshots. Round-1 files: `REPORT.md`. Raw data: `sessions.json`, `audit-results-all.json`, `pixel-metrics.json`.
 
@@ -48,9 +48,9 @@ objective image metrics from the same screenshots. Round-1 files: `REPORT.md`. R
 | caveman-3 | 0 | 0 | 61 | ok | ok | 3 | 5 |
 
 
-† rect collisions: geometric intersections between text rectangles at 375px. The heuristic over-counts when panels intentionally layer (bottom sheet over content behind it). All 9 mobile screenshots were reviewed visually; every layout is usable — verification note in `eval/flags/`.
+† rect collisions: geometric intersections between text rectangles at 375px. The heuristic over-counts when panels intentionally layer (bottom sheet over content behind it). All 9 mobile screenshots were reviewed visually; every layout is usable — verification note in `flags/`.
 
-Help probe note: `ponytail-2` shows FAIL in the table, but a manual re-check (`eval/flags/ponytail-2-hand.png`) confirms its help overlay opens correctly — the probe missed `position: fixed` elements. No real failures in the 9 across console, errors, panel, or help.
+Help probe note: `ponytail-2` shows FAIL in the table, but a manual re-check (`flags/ponytail-2-hand.png`) confirms its help overlay opens correctly — the probe missed `position: fixed` elements. No real failures in the 9 across console, errors, panel, or help.
 ## 5. Objective image metrics (scene-center crop, mean of 4 timed shots per app)
 
 | Variant | edge density ↑ | colorfulness ↑ | RMS contrast ↑ |
