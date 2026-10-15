@@ -157,10 +157,58 @@
     <a class="open ghost" href="v1/prompt.md">v1 spec (archived)</a>
   </div>
 
-<h2>v2 — live</h2>
-<p class="sub">The reproducibility contract — diff table above. 9 builds (3 variants × 3 rounds) + evaluation are pending separate approval; results will land in <a href="v2/eval/">v2/eval/</a> and appear here.</p>
+<h2>v2 — live (reproducibility round)</h2>
+<p class="sub">Nine builds from the pinned spec: scene convergence 5–27× vs v1 (centerMAE ratios 0.07–0.20), freeze gate 9/9 perfect (paused frames byte-identical at both checkpoints), ponytail still cheapest (−36%). Full numbers in <a href="v2/eval/AGGREGATE.md">AGGREGATE.md</a> and <a href="v2/eval/REPORT.md">REPORT.md</a>.</p>
+
+<div class="grid">
+  <div class="card">
+    <img src="v2/eval/vanilla-overview.png" alt="v2 vanilla overview">
+    <div class="body">
+      <div class="name">vanilla <span class="tag none">no skill</span></div>
+      <div class="verdict">Scene variance collapsed ~10× vs v1; its one HUD inconsistency was nav wrapping in run 2.</div>
+      <div class="runs">
+        <a class="run" href="v2/vanilla/"><b>R1</b> $0.22 · 1538L</a>
+        <a class="run" href="v2/vanilla-2/"><b>R2</b> $0.19 · 1857L</a>
+        <a class="run" href="v2/vanilla-3/"><b>R3</b> $0.28 · 1782L</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="v2/eval/ponytail-overview.png" alt="v2 ponytail overview">
+    <div class="body">
+      <div class="name">ponytail <span class="tag pony">ponytail</span></div>
+      <div class="verdict">Cheapest again (−36% vs vanilla) and the most HUD-consistent build (95% of HUD pixels within ±2 levels).</div>
+      <div class="runs">
+        <a class="run" href="v2/ponytail/"><b>R1</b> $0.16 · 1071L</a>
+        <a class="run" href="v2/ponytail-2/"><b>R2</b> $0.11 · 872L</a>
+        <a class="run" href="v2/ponytail-3/"><b>R3</b> $0.17 · 1362L</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="v2/eval/caveman-overview.png" alt="v2 caveman overview">
+    <div class="body">
+      <div class="name">caveman <span class="tag cave">caveman</span></div>
+      <div class="verdict">Best scene convergence of the round (ratios 0.07–0.09); its v1 cost volatility collapsed under the pinned spec.</div>
+      <div class="runs">
+        <a class="run" href="v2/caveman/"><b>R1</b> $0.31 · 1888L</a>
+        <a class="run" href="v2/caveman-2/"><b>R2</b> $0.16 · 1706L</a>
+        <a class="run" href="v2/caveman-3/"><b>R3</b> $0.13 · 1550L</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="row">
   <a class="open" href="v2/prompt.md">v2 spec (prompt.md — live)</a>
+  <a class="open ghost" href="v2/eval/index.html">Visual audit contact sheet</a>
+  <a class="open ghost" href="v2/eval/AGGREGATE.md">v2 aggregate report</a>
+  <a class="open ghost" href="v2/eval/REPORT.md">v2 report</a>
+  <a class="open ghost" href="v2/eval/reproducibility.json">Reproducibility JSON</a>
+  <a class="open ghost" href="v2/eval/blind/">Blind ranking pack (9 anonymized)</a>
+  <a class="open ghost" href="v2/eval/audit-results-all.json">Raw audit JSON</a>
 </div>
 
   <div class="foot">
