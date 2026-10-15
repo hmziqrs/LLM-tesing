@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ORBITAL — Interactive 3D Solar System</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%2305070d'/%3E%3Ccircle%20cx='16'%20cy='16'%20r='5.2'%20fill='%23ffcf6b'/%3E%3Cellipse%20cx='16'%20cy='16'%20rx='13'%20ry='6.4'%20fill='none'%20stroke='%2367e8f9'%20stroke-width='1.5'%20transform='rotate(-22%2016%2016)'/%3E%3Ccircle%20cx='27.4'%20cy='10.6'%20r='2.1'%20fill='%2367e8f9'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="hud hud-title">
+    <h1>ORBITAL</h1>
+    <p>Interactive 3D Solar System</p>
+  </header>
+
+  <nav class="hud hud-nav" aria-label="Quick navigation">
+    <button type="button" class="nav-btn" data-key="sun" aria-label="Focus Sun">Sun</button>
+    <button type="button" class="nav-btn" data-key="mercury" aria-label="Focus Mercury">Mercury</button>
+    <button type="button" class="nav-btn" data-key="venus" aria-label="Focus Venus">Venus</button>
+    <button type="button" class="nav-btn" data-key="earth" aria-label="Focus Earth">Earth</button>
+    <button type="button" class="nav-btn" data-key="mars" aria-label="Focus Mars">Mars</button>
+    <button type="button" class="nav-btn" data-key="jupiter" aria-label="Focus Jupiter">Jupiter</button>
+    <button type="button" class="nav-btn" data-key="saturn" aria-label="Focus Saturn">Saturn</button>
+    <button type="button" class="nav-btn" data-key="uranus" aria-label="Focus Uranus">Uranus</button>
+    <button type="button" class="nav-btn" data-key="neptune" aria-label="Focus Neptune">Neptune</button>
+  </nav>
+
+  <div class="hud hud-time panel">
+    <input id="speed" type="range" min="0" max="5" step="0.1" value="1" aria-label="Simulation speed" />
+    <output id="speed-readout" for="speed">1.0×</output>
+    <button type="button" id="pause" class="btn" aria-label="Pause simulation">Pause</button>
+  </div>
+
+  <div class="hud hud-orbit-hint">
+    <label class="orbit-toggle">
+      <input id="orbits" type="checkbox" checked aria-label="Toggle orbit lines" />
+      <span>Orbit lines</span>
+    </label>
+    <p class="hint">Drag to orbit · Scroll to zoom · Click a planet</p>
+  </div>
+
+  <aside id="info" class="hud info-panel panel" aria-live="polite" hidden>
+    <div class="info-head">
+      <h2 id="info-title"></h2>
+      <button type="button" id="info-close" aria-label="Close information panel">×</button>
+    </div>
+    <dl id="info-fields"></dl>
+    <p id="info-fact"></p>
+    <button type="button" id="info-back" class="btn">Back to overview</button>
+  </aside>
+
+  <div id="help" class="hud help-overlay" hidden>
+    <div class="help-panel panel" role="dialog" aria-label="Shortcuts">
+      <h2>Shortcuts</h2>
+      <ul>
+        <li>1–9 Focus a body</li>
+        <li>R Reset view</li>
+        <li>Space Play / pause</li>
+        <li>H Toggle this help</li>
+        <li>Esc Back to overview</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="hover-label" class="hover-label" hidden></div>
+
+  <div id="loading" class="loading-overlay">ORBITAL — loading…</div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

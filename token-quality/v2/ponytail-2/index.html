@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBITAL — Interactive 3D Solar System</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%2305070d'/%3E%3Cellipse%20cx='16'%20cy='16'%20rx='14'%20ry='5.5'%20fill='none'%20stroke='%2367e8f9'%20stroke-width='1.6'/%3E%3Ccircle%20cx='16'%20cy='16'%20r='6'%20fill='%23ffcf6b'/%3E%3Ccircle%20cx='28'%20cy='13'%20r='2'%20fill='%23e6edf3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="title" class="panel">
+  <h1>ORBITAL</h1>
+  <p>Interactive 3D Solar System</p>
+</div>
+
+<nav id="nav" class="panel" aria-label="Quick navigation">
+  <button aria-label="Focus Sun">Sun</button>
+  <button aria-label="Focus Mercury">Mercury</button>
+  <button aria-label="Focus Venus">Venus</button>
+  <button aria-label="Focus Earth">Earth</button>
+  <button aria-label="Focus Mars">Mars</button>
+  <button aria-label="Focus Jupiter">Jupiter</button>
+  <button aria-label="Focus Saturn">Saturn</button>
+  <button aria-label="Focus Uranus">Uranus</button>
+  <button aria-label="Focus Neptune">Neptune</button>
+</nav>
+
+<div id="time" class="panel">
+  <button id="play" aria-label="Pause simulation">Pause</button>
+  <input id="speed" type="range" min="0" max="5" step="0.1" value="1" aria-label="Simulation speed">
+  <output id="readout">1.0×</output>
+</div>
+
+<div id="options" class="panel">
+  <label><input id="orbits" type="checkbox" checked aria-label="Orbit lines"> Orbit lines</label>
+  <p>Drag to orbit · Scroll to zoom · Click a planet</p>
+</div>
+
+<aside id="info" class="panel" aria-live="polite" hidden>
+  <button id="close" aria-label="Close information panel">×</button>
+  <h2 id="iname"></h2>
+  <dl>
+    <dt>TYPE</dt><dd id="itype"></dd>
+    <dt>DIAMETER</dt><dd id="idiam"></dd>
+    <dt>DISTANCE FROM SUN</dt><dd id="idist"></dd>
+    <dt>ORBITAL PERIOD</dt><dd id="iperiod"></dd>
+    <dt>DAY LENGTH</dt><dd id="iday"></dd>
+    <dt>MOONS</dt><dd id="imoons"></dd>
+  </dl>
+  <p id="ifact"></p>
+  <button id="back">Back to overview</button>
+</aside>
+
+<div id="help" hidden>
+  <div class="panel">
+    <h2>Shortcuts</h2>
+    <p>1–9 Focus a body</p>
+    <p>R Reset view</p>
+    <p>Space Play / pause</p>
+    <p>H Toggle this help</p>
+    <p>Esc Back to overview</p>
+  </div>
+</div>
+
+<div id="label" hidden></div>
+<div id="loading">ORBITAL — loading…</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

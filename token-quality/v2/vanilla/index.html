@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBITAL</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle%20cx='16'%20cy='16'%20r='5'%20fill='%23ffcf6b'/%3E%3Cellipse%20cx='16'%20cy='16'%20rx='13'%20ry='6'%20fill='none'%20stroke='%2367e8f9'%20stroke-width='1.5'%20transform='rotate(-24%2016%2016)'/%3E%3Ccircle%20cx='26.3'%20cy='9.2'%20r='2'%20fill='%2367e8f9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+
+<div id="loading" class="loading">ORBITAL — loading…</div>
+
+<header class="hud hud-top">
+  <div class="title">
+    <h1>ORBITAL</h1>
+    <p class="subtitle">Interactive 3D Solar System</p>
+  </div>
+  <nav id="nav" class="nav" aria-label="Bodies">
+    <button type="button" data-body="sun" aria-label="Sun">Sun</button>
+    <button type="button" data-body="mercury" aria-label="Mercury">Mercury</button>
+    <button type="button" data-body="venus" aria-label="Venus">Venus</button>
+    <button type="button" data-body="earth" aria-label="Earth">Earth</button>
+    <button type="button" data-body="mars" aria-label="Mars">Mars</button>
+    <button type="button" data-body="jupiter" aria-label="Jupiter">Jupiter</button>
+    <button type="button" data-body="saturn" aria-label="Saturn">Saturn</button>
+    <button type="button" data-body="uranus" aria-label="Uranus">Uranus</button>
+    <button type="button" data-body="neptune" aria-label="Neptune">Neptune</button>
+  </nav>
+</header>
+
+<div class="hud hud-bottom">
+  <div class="panel time-controls">
+    <button id="play-pause" type="button" aria-label="Pause">Pause</button>
+    <input id="speed" type="range" min="0" max="5" step="0.1" value="1" aria-label="Simulation speed">
+    <span id="speed-readout" class="readout">1.0×</span>
+  </div>
+  <div class="panel orbit-hint">
+    <label class="toggle"><input id="orbit-toggle" type="checkbox" checked aria-label="Orbit lines"><span>Orbit lines</span></label>
+    <p class="hint">Drag to orbit · Scroll to zoom · Click a planet</p>
+  </div>
+</div>
+
+<aside id="info-panel" class="panel info-panel" aria-live="polite">
+  <div class="info-head">
+    <h2 id="info-name"></h2>
+    <button id="info-close" class="icon-btn" type="button" aria-label="Close information panel">×</button>
+  </div>
+  <dl id="info-fields" class="info-fields"></dl>
+  <p id="info-fact" class="info-fact"></p>
+  <button id="info-back" class="btn info-back" type="button" aria-label="Back to overview">Back to overview</button>
+</aside>
+
+<div id="help" class="help">
+  <div class="panel help-panel">
+    <h2 class="help-title">Shortcuts</h2>
+    <ul class="help-list">
+      <li>1–9 Focus a body</li>
+      <li>R Reset view</li>
+      <li>Space Play / pause</li>
+      <li>H Toggle this help</li>
+      <li>Esc Back to overview</li>
+    </ul>
+  </div>
+</div>
+
+<div id="hover-label" class="hover-label"></div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORBITAL — Interactive 3D Solar System</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2305070d'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23ffcf8a'/%3E%3Cellipse cx='32' cy='32' rx='23' ry='9' fill='none' stroke='%2367e8f9' stroke-opacity='0.75' stroke-width='2'/%3E%3Ccircle cx='55' cy='32' r='3.5' fill='%2367e8f9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <div class="hud-top">
+    <header class="panel title-panel">
+      <h1>ORBITAL</h1>
+      <p class="subtitle">Interactive 3D Solar System</p>
+    </header>
+    <nav class="panel nav-panel" id="navPanel" aria-label="Focus a body"></nav>
+  </div>
+
+  <div class="hud-bottom">
+    <div class="panel time-panel">
+      <button type="button" class="btn" id="pauseBtn" aria-label="Play or pause the simulation">Pause</button>
+      <input type="range" id="speedSlider" min="0" max="5" step="0.1" value="1" aria-label="Simulation speed">
+      <span class="speed-value" id="speedValue">1.0×</span>
+    </div>
+    <div class="panel view-panel">
+      <label class="toggle">
+        <input type="checkbox" id="orbitToggle" checked aria-label="Show orbit lines">
+        <span>Orbit lines</span>
+      </label>
+      <p class="hint">Drag to orbit · Scroll to zoom · Click a planet</p>
+    </div>
+  </div>
+
+  <aside class="panel info-panel" id="infoPanel" aria-live="polite" hidden>
+    <div class="info-head">
+      <h2 id="infoName">Body</h2>
+      <button type="button" class="icon-btn" id="infoClose" aria-label="Close information panel">×</button>
+    </div>
+    <dl class="info-fields" id="infoFields"></dl>
+    <p class="info-fact" id="infoFact"></p>
+    <button type="button" class="btn back-btn" id="infoBack">Back to overview</button>
+  </aside>
+
+  <div class="help-overlay" id="helpOverlay" hidden>
+    <div class="panel help-panel" role="dialog" aria-label="Shortcuts">
+      <h2>Shortcuts</h2>
+      <ul class="help-list">
+        <li><span class="key">1–9</span> Focus a body</li>
+        <li><span class="key">R</span> Reset view</li>
+        <li><span class="key">Space</span> Play / pause</li>
+        <li><span class="key">H</span> Toggle this help</li>
+        <li><span class="key">Esc</span> Back to overview</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="loading-overlay" id="loading">ORBITAL — loading…</div>
+  <div class="hover-label" id="hoverLabel" hidden></div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
