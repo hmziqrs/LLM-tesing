@@ -1,0 +1,323 @@
+{
+  "vanilla": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/vanilla/",
+      "http://127.0.0.1:4173/v2/vanilla/style.css",
+      "http://127.0.0.1:4173/v2/vanilla/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/vanilla/textures.js"
+    ],
+    "loadMs": 363,
+    "fps": 51,
+    "probe": {
+      "title": "ORBITAL",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "Pause 1.0× | Orbit lines Drag to orbit · Scroll to zoom · Click a planet | Saturn × TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 29.4 years DAY LENGTH 10.7 hours MOONS 274 Its rings span about 280,000 km but average only tens of ",
+    "help": "SHORTCUTS 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 46,
+      "overlaps": 0
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/vanilla/",
+      "http://127.0.0.1:4173/v2/vanilla/style.css",
+      "http://127.0.0.1:4173/v2/vanilla/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/vanilla/textures.js"
+    ]
+  },
+  "vanilla-2": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/vanilla-2/",
+      "http://127.0.0.1:4173/v2/vanilla-2/style.css",
+      "http://127.0.0.1:4173/v2/vanilla-2/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/vanilla-2/data.js",
+      "http://127.0.0.1:4173/v2/vanilla-2/textures.js"
+    ],
+    "loadMs": 192,
+    "fps": 61,
+    "probe": {
+      "title": "ORBITAL — Interactive 3D Solar System",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "ORBITAL Interactive 3D Solar System | Sun Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune | Pause 1.0× | Orbit lines Drag to orbit · Scroll to zoom · Click a planet | × Saturn TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 2",
+    "help": "Shortcuts 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 38,
+      "overlaps": 1
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/vanilla-2/",
+      "http://127.0.0.1:4173/v2/vanilla-2/style.css",
+      "http://127.0.0.1:4173/v2/vanilla-2/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/vanilla-2/data.js",
+      "http://127.0.0.1:4173/v2/vanilla-2/textures.js"
+    ]
+  },
+  "vanilla-3": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/vanilla-3/",
+      "http://127.0.0.1:4173/v2/vanilla-3/style.css",
+      "http://127.0.0.1:4173/v2/vanilla-3/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/vanilla-3/data.js",
+      "http://127.0.0.1:4173/v2/vanilla-3/textures.js"
+    ],
+    "loadMs": 513,
+    "fps": 12,
+    "probe": {
+      "title": "ORBITAL",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "ORBITAL Interactive 3D Solar System Sun Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune SATURN × TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 29.4 years DAY LENGTH 10.7 hours MOONS 274 Its rings span about 280,000 km but a",
+    "help": "SHORTCUTS 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 43,
+      "overlaps": 0
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/vanilla-3/",
+      "http://127.0.0.1:4173/v2/vanilla-3/style.css",
+      "http://127.0.0.1:4173/v2/vanilla-3/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/vanilla-3/data.js",
+      "http://127.0.0.1:4173/v2/vanilla-3/textures.js"
+    ]
+  },
+  "ponytail": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/ponytail/",
+      "http://127.0.0.1:4173/v2/ponytail/style.css",
+      "http://127.0.0.1:4173/v2/ponytail/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ],
+    "loadMs": 267,
+    "fps": 60,
+    "probe": {
+      "title": "ORBITAL",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "ORBITAL Interactive 3D Solar System Sun Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune × Saturn TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 29.4 years DAY LENGTH 10.7 hours MOONS 274 Its rings span about 280,000 km but a",
+    "help": "Shortcuts 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 30,
+      "overlaps": 1
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/ponytail/",
+      "http://127.0.0.1:4173/v2/ponytail/style.css",
+      "http://127.0.0.1:4173/v2/ponytail/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ]
+  },
+  "ponytail-2": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/ponytail-2/",
+      "http://127.0.0.1:4173/v2/ponytail-2/style.css",
+      "http://127.0.0.1:4173/v2/ponytail-2/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ],
+    "loadMs": 502,
+    "fps": 16,
+    "probe": {
+      "title": "ORBITAL — Interactive 3D Solar System",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "ORBITAL Interactive 3D Solar System Sun Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune Pause 1.0× Orbit lines Drag to orbit · Scroll to zoom · Click a planet × Saturn TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 29.4 year",
+    "help": "Shortcuts 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 30,
+      "overlaps": 1
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/ponytail-2/",
+      "http://127.0.0.1:4173/v2/ponytail-2/style.css",
+      "http://127.0.0.1:4173/v2/ponytail-2/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ]
+  },
+  "ponytail-3": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/ponytail-3/",
+      "http://127.0.0.1:4173/v2/ponytail-3/style.css",
+      "http://127.0.0.1:4173/v2/ponytail-3/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ],
+    "loadMs": 447,
+    "fps": 61,
+    "probe": {
+      "title": "ORBITAL — Interactive 3D Solar System",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "ORBITAL Interactive 3D Solar System | Sun Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune | Pause 1.0× | Orbit lines Drag to orbit · Scroll to zoom · Click a planet | × SATURN TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 2",
+    "help": "SHORTCUTS 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 36,
+      "overlaps": 17
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/ponytail-3/",
+      "http://127.0.0.1:4173/v2/ponytail-3/style.css",
+      "http://127.0.0.1:4173/v2/ponytail-3/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ]
+  },
+  "caveman": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/caveman/",
+      "http://127.0.0.1:4173/v2/caveman/style.css",
+      "http://127.0.0.1:4173/v2/caveman/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%2305070d' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    ],
+    "loadMs": 370,
+    "fps": 15,
+    "probe": {
+      "title": "ORBITAL",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "SATURN × TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 29.4 years DAY LENGTH 10.7 hours MOONS 274 Its rings span about 280,000 km but average only tens of metres thick. Back to overview | Pause 1.0× | Orbit lines | Shortcuts 1–9 F",
+    "help": "SHORTCUTS 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 38,
+      "overlaps": 0
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/caveman/",
+      "http://127.0.0.1:4173/v2/caveman/style.css",
+      "http://127.0.0.1:4173/v2/caveman/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ]
+  },
+  "caveman-2": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/caveman-2/",
+      "http://127.0.0.1:4173/v2/caveman-2/style.css",
+      "http://127.0.0.1:4173/v2/caveman-2/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/caveman-2/data.js",
+      "http://127.0.0.1:4173/v2/caveman-2/textures.js"
+    ],
+    "loadMs": 133,
+    "fps": 60,
+    "probe": {
+      "title": "ORBITAL — Interactive 3D Solar System",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "ORBITAL Interactive 3D Solar System Sun Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune Pause 1.0× Orbit lines Drag to orbit · Scroll to zoom · Click a planet Saturn × TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 29.4 year",
+    "help": "Shortcuts 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 32,
+      "overlaps": 0
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/caveman-2/",
+      "http://127.0.0.1:4173/v2/caveman-2/style.css",
+      "http://127.0.0.1:4173/v2/caveman-2/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "http://127.0.0.1:4173/v2/caveman-2/data.js",
+      "http://127.0.0.1:4173/v2/caveman-2/textures.js"
+    ]
+  },
+  "caveman-3": {
+    "consoleMessages": [],
+    "pageErrors": [],
+    "requests": [
+      "http://127.0.0.1:4173/v2/caveman-3/",
+      "http://127.0.0.1:4173/v2/caveman-3/style.css",
+      "http://127.0.0.1:4173/v2/caveman-3/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ],
+    "loadMs": 888,
+    "fps": 16,
+    "probe": {
+      "title": "ORBITAL — Interactive 3D Solar System",
+      "buttons": 12,
+      "ranges": 1,
+      "ariaLive": true,
+      "hasScrollbar": false
+    },
+    "navClick": "ok",
+    "panel": "ORBITAL Interactive 3D Solar System Sun Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune 1.0× Pause Orbit lines Drag to orbit · Scroll to zoom · Click a planet SATURN × TYPE Gas giant DIAMETER 120,536 km DISTANCE FROM SUN 9.58 AU ORBITAL PERIOD 29.4 year",
+    "help": "SHORTCUTS 1–9 Focus a body R Reset view Space Play / pause H Toggle this help Esc Back to overview",
+    "mobile": {
+      "textNodes": 42,
+      "overlaps": 0
+    },
+    "requestsUnique": [
+      "http://127.0.0.1:4173/v2/caveman-3/",
+      "http://127.0.0.1:4173/v2/caveman-3/style.css",
+      "http://127.0.0.1:4173/v2/caveman-3/main.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js"
+    ]
+  }
+}
